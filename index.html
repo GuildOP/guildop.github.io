@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GuildOP: a free Discord bot and website for one server</title>
+<meta name="description" content="GuildOP is a free, open source Discord bot with its own website, staff page, member profiles, embed editor and a module store. You host it, you own it. MIT license.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="GuildOP: a free Discord bot and website for one server">
+<meta property="og:description" content="Open source, self-hosted, MIT. One bot, one website, one Discord server.">
+<meta property="og:image" content="https://guildop.github.io/assets/social.png">
+<meta name="theme-color" content="#0b0d12">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="28" height="28">GuildOP</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#modules">Modules</a>
+      <a href="#install">Install</a>
+      <a href="#story">Story</a>
+      <a class="btn sm" href="https://github.com/GuildOP/guildop">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <p class="tag">// open source · MIT · self-hosted</p>
+    <h1>A Discord bot <em>and</em> the website that goes with it.</h1>
+    <p class="lead">GuildOP runs one Discord server. It gives you moderation, logs, welcome messages, levels and an embed editor, plus a public site with a staff page, member profiles and news. Free. You host it, you own the data.</p>
+    <div class="cta">
+      <a class="btn" href="https://github.com/GuildOP/guildop">View on GitHub</a>
+      <a class="btn ghost" href="#install">Install it</a>
+      <a class="btn ghost" href="https://discord.gg/9FhuaVJbGb">Join the Discord</a>
+    </div>
+    <figure class="shot hero-shot"><img src="assets/admin-modules.png" alt="The GuildOP modules page" width="1440" height="900"></figure>
+  </section>
+
+  <section class="wrap" id="features">
+    <h2>What you get</h2>
+    <div class="grid">
+      <article class="panel"><h3>Website and bot in one</h3><p>One Node process serves the bot, the API and a React site. Sign in with Discord, no second account.</p></article>
+      <article class="panel"><h3>Admin panel</h3><p>Turn modules on, change settings, edit pages and news from the browser. No config files for daily work.</p></article>
+      <article class="panel"><h3>Full logging</h3><p>Every audit log entry is posted to the right channel, plus message edits and deletes, joins, leaves and voice. One click builds the category and channels.</p></article>
+      <article class="panel"><h3>Embed editor</h3><p>A visual editor with a live preview. Post and edit embeds from the site or with a right-click action in Discord.</p></article>
+      <article class="panel"><h3>Staff page and profiles</h3><p>Roles, ranks, XP, bios and links, kept in sync with your server automatically.</p></article>
+      <article class="panel"><h3>Themes</h3><p>Dark, semi-dark and light, six color presets, your own accent, corner style and fonts. Visitors can switch too.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap" id="look">
+    <h2>A look at it</h2>
+    <div class="gallery">
+      <figure class="shot"><img loading="lazy" src="assets/module-sheet.png" alt="Editing a module"><figcaption>Click a module to edit it.</figcaption></figure>
+      <figure class="shot"><img loading="lazy" src="assets/admin-store.png" alt="The module store"><figcaption>The module store.</figcaption></figure>
+      <figure class="shot"><img loading="lazy" src="assets/home.png" alt="The public site"><figcaption>The public site.</figcaption></figure>
+      <figure class="shot"><img loading="lazy" src="assets/embed-editor.png" alt="The embed editor"><figcaption>The embed editor.</figcaption></figure>
+      <figure class="shot"><img loading="lazy" src="assets/docs.png" alt="Built-in docs"><figcaption>Docs built into the site.</figcaption></figure>
+      <figure class="shot phone"><img loading="lazy" src="assets/mobile.png" alt="Mobile layout"><figcaption>It works on a phone.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="wrap" id="modules">
+    <h2>Modules</h2>
+    <p class="sub">Six are built in. More live in the <a href="https://github.com/GuildOP/guildop-modules">module store</a>, installed with one click and removed just as easily.</p>
+    <div class="chips">
+      <span>Logging</span><span>Moderation</span><span>Welcome and goodbye</span><span>Auto roles</span><span>Levels</span><span>Embeds</span>
+      <span class="store">AutoMod</span><span class="store">Birthdays</span><span class="store">Giveaways</span><span class="store">Polls</span><span class="store">Reminders</span><span class="store">Role buttons</span><span class="store">Starboard</span><span class="store">Suggestions</span><span class="store">Tags</span><span class="store">Tickets</span><span class="store">Verification</span>
+    </div>
+    <p class="small">Solid chips are built in, outlined chips come from the store. Writing your own is a single JavaScript file.</p>
+  </section>
+
+  <section class="wrap" id="install">
+    <h2>Install it</h2>
+    <p class="sub">You need a small Linux server (Ubuntu is tested), a domain name and about ten minutes.</p>
+    <div class="steps">
+      <div class="panel"><b>1</b><p>Create a Discord application, turn on the Server Members intent, and invite the bot.</p></div>
+      <div class="panel"><b>2</b><p>Run the installer. It asks for your domain and Discord values, then builds and starts everything.</p><pre><code>git clone https://github.com/GuildOP/guildop.git ~/guildop
+cd ~/guildop
+sudo bash scripts/install.sh
+bash scripts/setup.sh</code></pre></div>
+      <div class="panel"><b>3</b><p>Open your domain, sign in with Discord, and go to Admin.</p></div>
+    </div>
+    <p>Prefer to let an AI do it? The docs have a complete prompt for Claude or ChatGPT that covers every dependency. Secrets stay on your machine.</p>
+    <p><a class="btn ghost" href="https://github.com/GuildOP/guildop/tree/main/docs/site">Read the docs</a></p>
+  </section>
+
+  <section class="wrap" id="story">
+    <h2>Who makes this</h2>
+    <div class="panel wide">
+      <p>I have been scripting bots since 1995, in the IRC era, with full client scripts and a lot of them. Roughly thirty years and millions of lines of code. GuildOP is what I would want to hand to anyone running a Discord community: simple to own, easy to read, nothing locked away.</p>
+      <p>It started as a private bot for my own servers. Making it open source means you can read every line, change it, and keep it running after I stop.</p>
+      <p><b>Where money goes.</b> I host other projects, bots and game servers for free and pay a little to cover the costs. There has never been a profit and it is mostly for fun. If there is one day, it goes into hosting and new tools for better open source software.</p>
+      <p><b>About the install ping.</b> A fresh install can send one message saying it is online, with a random id, the version, your server name and member count. It is sent once, you can turn it off with <code>ANNOUNCE_INSTANCE=0</code>, and it is documented in the README.</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="join">
+    <div class="panel wide join">
+      <div><h2>Come say hi</h2><p>Questions, bugs or a module idea? The Discord is the fastest way. Pull requests are welcome, and contributors get a role.</p></div>
+      <div class="cta"><a class="btn" href="https://discord.gg/9FhuaVJbGb">Join the Discord</a><a class="btn ghost" href="https://github.com/GuildOP/guildop/blob/main/CONTRIBUTING.md">Contribute</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>MIT licensed. Made by the GuildOP contributors.</span>
+    <span><a href="https://github.com/GuildOP">GitHub</a> · <a href="https://guildop.xyz">Live example</a> · <a href="https://guildop.xyz/host">$5 bot hosting</a></span>
+  </div>
+</footer>
+</body>
+</html>
