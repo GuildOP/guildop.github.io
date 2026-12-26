@@ -6,120 +6,137 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <title>GuildOP: a free Discord bot and website for one server</title>
 <meta name="description" content="GuildOP is a free, open source Discord bot with its own website, dashboard, profiles and 53 modules, in 15 languages. You host it, you own it.">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://guildop.github.io/">
+<link rel="alternate" hreflang="de" href="https://guildop.github.io/de/">
+<link rel="alternate" hreflang="en" href="https://guildop.github.io/">
+<link rel="alternate" hreflang="es" href="https://guildop.github.io/es/">
+<link rel="alternate" hreflang="fr" href="https://guildop.github.io/fr/">
+<link rel="alternate" hreflang="id" href="https://guildop.github.io/id/">
+<link rel="alternate" hreflang="it" href="https://guildop.github.io/it/">
+<link rel="alternate" hreflang="ja" href="https://guildop.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://guildop.github.io/ko/">
+<link rel="alternate" hreflang="nl" href="https://guildop.github.io/nl/">
+<link rel="alternate" hreflang="pl" href="https://guildop.github.io/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://guildop.github.io/pt-BR/">
+<link rel="alternate" hreflang="ru" href="https://guildop.github.io/ru/">
+<link rel="alternate" hreflang="tr" href="https://guildop.github.io/tr/">
+<link rel="alternate" hreflang="vi" href="https://guildop.github.io/vi/">
+<link rel="alternate" hreflang="zh-CN" href="https://guildop.github.io/zh-CN/">
+<link rel="alternate" hreflang="x-default" href="https://guildop.github.io/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="GuildOP: a free Discord bot and website for one server">
 <meta property="og:description" content="Open source, self-hosted, MIT. One bot, one website, one Discord server.">
 <meta property="og:image" content="https://guildop.github.io/assets/social.png">
 <meta name="theme-color" content="#090c11">
-<link rel="stylesheet" href="style.css">
-<script src="site.js"></script>
+<link rel="stylesheet" href="/style.css">
+<script src="/site.js"></script>
 </head>
 <body>
-<a class="skip" href="#top"><span class="en" lang="en">Skip to the content</span><span class="fr" lang="fr">Aller au contenu</span></a>
+<a class="skip" href="#top">Skip to the content</a>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="28" height="28">GuildOP</a>
+    <a class="brand" href="#top"><img src="/assets/mark.svg" alt="" width="28" height="28">GuildOP</a>
     <nav>
-      <a href="#features"><span class="en" lang="en">Features</span><span class="fr" lang="fr">Fonctions</span></a>
-      <a href="#modules"><span class="en" lang="en">Modules</span><span class="fr" lang="fr">Modules</span></a>
-      <a href="#install"><span class="en" lang="en">Install</span><span class="fr" lang="fr">Installer</span></a>
-      <a href="#story"><span class="en" lang="en">Story</span><span class="fr" lang="fr">Histoire</span></a>
-      <span class="lang"><button type="button" data-lang="fr" lang="fr">FR</button><button type="button" data-lang="en" lang="en">EN</button></span>
-      <button type="button" class="sun" id="sun" aria-label="Light mode / Mode clair" aria-pressed="false"><span></span></button>
+      <a href="#features">Features</a>
+      <a href="#modules">Modules</a>
+      <a href="#install">Install</a>
+      <a href="#story">Story</a>
+      <details class="lang"><summary title="Language">English</summary><div><a href="/de/" lang="de" data-lang="de">Deutsch</a><a href="/" lang="en" data-lang="en" aria-current="true">English</a><a href="/es/" lang="es" data-lang="es">Español</a><a href="/fr/" lang="fr" data-lang="fr">Français</a><a href="/id/" lang="id" data-lang="id">Bahasa Indonesia</a><a href="/it/" lang="it" data-lang="it">Italiano</a><a href="/ja/" lang="ja" data-lang="ja">日本語</a><a href="/ko/" lang="ko" data-lang="ko">한국어</a><a href="/nl/" lang="nl" data-lang="nl">Nederlands</a><a href="/pl/" lang="pl" data-lang="pl">Polski</a><a href="/pt-BR/" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a><a href="/ru/" lang="ru" data-lang="ru">Русский</a><a href="/tr/" lang="tr" data-lang="tr">Türkçe</a><a href="/vi/" lang="vi" data-lang="vi">Tiếng Việt</a><a href="/zh-CN/" lang="zh-CN" data-lang="zh-CN">简体中文</a></div></details>
+      <button type="button" class="sun" id="sun" aria-label="Light mode" aria-pressed="false"><span></span></button>
     </nav>
   </div>
 </header>
 
 <main id="top">
   <section class="hero wrap">
-    <p class="tag"><span class="en" lang="en">open source, MIT, self-hosted</span><span class="fr" lang="fr">open source, MIT, chez toi</span></p>
-    <h1><span class="en" lang="en">A Discord bot <em>and</em> the website that goes with it.</span><span class="fr" lang="fr">Un bot Discord <em>et</em> le site web qui va avec.</span></h1>
-    <p class="lead"><span class="en" lang="en">GuildOP runs one Discord server: moderation, tickets, levels, alerts, games, 53 modules in all, with a public site and a dashboard. It speaks 15 languages. Free. You host it, you own the data.</span><span class="fr" lang="fr">GuildOP gère un serveur Discord : modération, tickets, niveaux, alertes, jeux, 53 modules en tout, avec un site public et un tableau de bord. Il parle 15 langues. Gratuit. Tu l'héberges, les données sont à toi.</span></p>
+    <p class="tag">open source, MIT, self-hosted</p>
+    <h1>A Discord bot <em>and</em> the website that goes with it.</h1>
+    <p class="lead">GuildOP runs one Discord server: moderation, tickets, levels, alerts, games, 53 modules in all, with a public site and a dashboard. It speaks 15 languages. Free. You host it, you own the data.</p>
     <div class="cta">
-      <a class="btn" href="https://github.com/GuildOP/guildop"><span class="en" lang="en">View on GitHub</span><span class="fr" lang="fr">Voir sur GitHub</span></a>
-      <a class="btn ghost" href="https://guildop.xyz"><span class="en" lang="en">See a live site</span><span class="fr" lang="fr">Voir un vrai site</span></a>
-      <a class="btn ghost" href="https://discord.gg/9FhuaVJbGb"><span class="en" lang="en">Join the Discord</span><span class="fr" lang="fr">Rejoindre le Discord</span></a>
+      <a class="btn" href="https://github.com/GuildOP/guildop">View on GitHub</a>
+      <a class="btn ghost" href="https://guildop.xyz">See a live site</a>
+      <a class="btn ghost" href="https://discord.gg/9FhuaVJbGb">Join the Discord</a>
     </div>
-    <figure class="shot hero-shot"><img src="assets/admin-modules.png" alt="The dashboard with its list of modules" width="1440" height="900"></figure>
+    <figure class="shot hero-shot"><img src="/assets/admin-modules.png" alt="The dashboard with its list of modules" width="1440" height="900"></figure>
   </section>
 
   <section class="wrap" id="features">
-    <h2><span class="en" lang="en">What you get</span><span class="fr" lang="fr">Ce que tu obtiens</span></h2>
+    <h2>What you get</h2>
     <div class="grid">
-      <article class="panel"><h3><span class="en" lang="en">Website and bot in one</span><span class="fr" lang="fr">Site et bot ensemble</span></h3><p><span class="en" lang="en">One program runs the bot and the site. Members sign in with Discord, no second account.</span><span class="fr" lang="fr">Un seul programme fait tourner le bot et le site. Les membres se connectent avec Discord, sans deuxième compte.</span></p></article>
-      <article class="panel"><h3><span class="en" lang="en">Everything from the browser</span><span class="fr" lang="fr">Tout depuis le navigateur</span></h3><p><span class="en" lang="en">Turn modules on, change settings, write pages and news. No files to edit for daily work.</span><span class="fr" lang="fr">Active des modules, change les réglages, écris des pages et des nouvelles. Aucun fichier à modifier au quotidien.</span></p></article>
-      <article class="panel"><h3><span class="en" lang="en">Tickets on the site</span><span class="fr" lang="fr">Les tickets sur le site</span></h3><p><span class="en" lang="en">Read, answer, close and restore tickets from the dashboard. Staff get this page without being admins, and transcripts stay as long as you choose.</span><span class="fr" lang="fr">Lis, réponds, ferme et restaure les tickets depuis le tableau de bord. L’équipe a cette page sans être admin, et les transcriptions restent le temps que tu choisis.</span></p></article>
-      <article class="panel"><h3><span class="en" lang="en">15 languages</span><span class="fr" lang="fr">15 langues</span></h3><p><span class="en" lang="en">The bot answers each member in the language of their Discord. The site and the dashboard follow too.</span><span class="fr" lang="fr">Le bot répond à chaque membre dans la langue de son Discord. Le site et le tableau de bord suivent aussi.</span></p></article>
-      <article class="panel"><h3><span class="en" lang="en">Made for everyone</span><span class="fr" lang="fr">Pour tout le monde</span></h3><p><span class="en" lang="en">High contrast, bigger text, letters for dyslexia and no animation on the site. Image descriptions and simple text in Discord.</span><span class="fr" lang="fr">Contraste élevé, texte plus gros, lettres pour la dyslexie et aucune animation sur le site. Descriptions d’images et texte simple dans Discord.</span></p></article>
-      <article class="panel"><h3><span class="en" lang="en">Full logging</span><span class="fr" lang="fr">Journaux complets</span></h3><p><span class="en" lang="en">Every audit log entry goes to the right channel, plus message edits, joins, leaves and voice.</span><span class="fr" lang="fr">Chaque entrée du journal d’audit va dans le bon salon, avec les messages modifiés, les arrivées, les départs et le vocal.</span></p></article>
-      <article class="panel"><h3><span class="en" lang="en">Embed editor</span><span class="fr" lang="fr">Éditeur d’embeds</span></h3><p><span class="en" lang="en">A visual editor with a live preview. Post and edit from the site or with a right-click in Discord.</span><span class="fr" lang="fr">Un éditeur visuel avec aperçu en direct. Publie et modifie depuis le site ou par clic droit dans Discord.</span></p></article>
-      <article class="panel"><h3><span class="en" lang="en">Quebec’s Law 25</span><span class="fr" lang="fr">La Loi 25 du Québec</span></h3><p><span class="en" lang="en">A privacy page written from your modules, <code>/privacy</code> to download or erase your data, automatic erasure and an incident register.</span><span class="fr" lang="fr">Une page de confidentialité écrite selon tes modules, <code>/privacy</code> pour télécharger ou effacer ses données, l’effacement automatique et un registre des incidents.</span></p></article>
-      <article class="panel"><h3><span class="en" lang="en">Yours to style</span><span class="fr" lang="fr">À ton image</span></h3><p><span class="en" lang="en">Dark, semi-dark and light, six color presets, your own accent, corners and fonts.</span><span class="fr" lang="fr">Sombre, mi-sombre et clair, six palettes, ta propre couleur, tes coins et tes polices.</span></p></article>
+      <article class="panel"><h3>Website and bot in one</h3><p>One program runs the bot and the site. Members sign in with Discord, no second account.</p></article>
+      <article class="panel"><h3>Everything from the browser</h3><p>Turn modules on, change settings, write pages and news. No files to edit for daily work.</p></article>
+      <article class="panel"><h3>Tickets on the site</h3><p>Read, answer, close and restore tickets from the dashboard. Staff get this page without being admins, and transcripts stay as long as you choose.</p></article>
+      <article class="panel"><h3>15 languages</h3><p>The bot answers each member in the language of their Discord. The site and the dashboard follow too.</p></article>
+      <article class="panel"><h3>Made for everyone</h3><p>High contrast, bigger text, letters for dyslexia and no animation on the site. Image descriptions and simple text in Discord.</p></article>
+      <article class="panel"><h3>Full logging</h3><p>Every audit log entry goes to the right channel, plus message edits, joins, leaves and voice.</p></article>
+      <article class="panel"><h3>Embed editor</h3><p>A visual editor with a live preview. Post and edit from the site or with a right-click in Discord.</p></article>
+      <article class="panel"><h3>Quebec’s Law 25</h3><p>A privacy page written from your modules, <code>/privacy</code> to download or erase your data, automatic erasure and an incident register.</p></article>
+      <article class="panel"><h3>Yours to style</h3><p>Dark, semi-dark and light, six color presets, your own accent, corners and fonts.</p></article>
     </div>
   </section>
 
   <section class="wrap" id="look">
-    <h2><span class="en" lang="en">A look at it</span><span class="fr" lang="fr">Un aperçu</span></h2>
+    <h2>A look at it</h2>
     <div class="gallery">
-      <figure class="shot"><img loading="lazy" src="assets/home.png" alt="" width="1440" height="860"><figcaption><span class="en" lang="en">The public site.</span><span class="fr" lang="fr">Le site public.</span></figcaption></figure>
-      <figure class="shot"><img loading="lazy" src="assets/admin-store.png" alt="" width="1440" height="900"><figcaption><span class="en" lang="en">The module store.</span><span class="fr" lang="fr">La boutique de modules.</span></figcaption></figure>
-      <figure class="shot"><img loading="lazy" src="assets/module-sheet.png" alt="" width="1440" height="900"><figcaption><span class="en" lang="en">Settings with a live preview.</span><span class="fr" lang="fr">Les réglages, avec aperçu en direct.</span></figcaption></figure>
-      <figure class="shot"><img loading="lazy" src="assets/ticket.png" alt="" width="1440" height="900"><figcaption><span class="en" lang="en">A ticket, opened on the site.</span><span class="fr" lang="fr">Un ticket, ouvert dans le site.</span></figcaption></figure>
-      <figure class="shot"><img loading="lazy" src="assets/privacy.png" alt="" width="1440" height="900"><figcaption><span class="en" lang="en">The privacy checklist.</span><span class="fr" lang="fr">La liste de confidentialité.</span></figcaption></figure>
-      <figure class="shot"><img loading="lazy" src="assets/embed-editor.png" alt="" width="1440" height="1000"><figcaption><span class="en" lang="en">The embed editor.</span><span class="fr" lang="fr">L’éditeur d’embeds.</span></figcaption></figure>
-      <figure class="shot"><img loading="lazy" src="assets/docs.png" alt="" width="1440" height="1000"><figcaption><span class="en" lang="en">Docs built into the site.</span><span class="fr" lang="fr">La documentation, dans le site.</span></figcaption></figure>
-      <figure class="shot phone"><img loading="lazy" src="assets/mobile.png" alt="" width="390" height="780"><figcaption><span class="en" lang="en">It works on a phone.</span><span class="fr" lang="fr">Ça marche sur un téléphone.</span></figcaption></figure>
+      <figure class="shot"><img loading="lazy" src="/assets/home.png" alt="" width="1440" height="860"><figcaption>The public site.</figcaption></figure>
+      <figure class="shot"><img loading="lazy" src="/assets/admin-store.png" alt="" width="1440" height="900"><figcaption>The module store.</figcaption></figure>
+      <figure class="shot"><img loading="lazy" src="/assets/module-sheet.png" alt="" width="1440" height="900"><figcaption>Settings with a live preview.</figcaption></figure>
+      <figure class="shot"><img loading="lazy" src="/assets/ticket.png" alt="" width="1440" height="900"><figcaption>A ticket, opened on the site.</figcaption></figure>
+      <figure class="shot"><img loading="lazy" src="/assets/privacy.png" alt="" width="1440" height="900"><figcaption>The privacy checklist.</figcaption></figure>
+      <figure class="shot"><img loading="lazy" src="/assets/embed-editor.png" alt="" width="1440" height="1000"><figcaption>The embed editor.</figcaption></figure>
+      <figure class="shot"><img loading="lazy" src="/assets/docs.png" alt="" width="1440" height="1000"><figcaption>Docs built into the site.</figcaption></figure>
+      <figure class="shot phone"><img loading="lazy" src="/assets/mobile.png" alt="" width="390" height="780"><figcaption>It works on a phone.</figcaption></figure>
     </div>
   </section>
 
   <section class="wrap" id="modules">
     <h2>Modules</h2>
-    <p class="sub"><span class="en" lang="en">Eight are built in. 45 more install from the <a href="https://github.com/GuildOP/guildop-modules">module store</a> with one click, and leave as easily.</span><span class="fr" lang="fr">Huit sont intégrés. 45 autres s’installent depuis la <a href="https://github.com/GuildOP/guildop-modules">boutique</a> en un clic, et repartent aussi facilement.</span></p>
-    <h3><span class="en" lang="en">Built in</span><span class="fr" lang="fr">Intégrés</span></h3><ul class="chips"><li><span class="en" lang="en">Logging</span><span class="fr" lang="fr">Journalisation</span></li><li><span class="en" lang="en">Moderation</span><span class="fr" lang="fr">Modération</span></li><li><span class="en" lang="en">Everyday commands</span><span class="fr" lang="fr">Commandes de tous les jours</span></li><li><span class="en" lang="en">Welcome and goodbye</span><span class="fr" lang="fr">Bienvenue et au revoir</span></li><li><span class="en" lang="en">Auto roles</span><span class="fr" lang="fr">Rôles automatiques</span></li><li><span class="en" lang="en">Levels</span><span class="fr" lang="fr">Niveaux</span></li><li><span class="en" lang="en">Embeds</span><span class="fr" lang="fr">Embeds</span></li><li><span class="en" lang="en">Privacy</span><span class="fr" lang="fr">Confidentialité</span></li></ul>
-    <h3><span class="en" lang="en">Safety</span><span class="fr" lang="fr">Sécurité</span></h3><ul class="chips store"><li>Anti-nuke</li><li>Anti-raid</li><li><span class="en" lang="en">Ban appeals</span><span class="fr" lang="fr">Appels de bannissement</span></li><li>AutoMod</li><li><span class="en" lang="en">Discord AutoMod</span><span class="fr" lang="fr">AutoMod de Discord</span></li><li><span class="en" lang="en">Honeypot</span><span class="fr" lang="fr">Pot de miel</span></li><li><span class="en" lang="en">Logs</span><span class="fr" lang="fr">Journaux</span></li><li><span class="en" lang="en">Role backup</span><span class="fr" lang="fr">Sauvegarde des rôles</span></li><li><span class="en" lang="en">Role actions</span><span class="fr" lang="fr">Actions de rôle</span></li><li><span class="en" lang="en">Verification</span><span class="fr" lang="fr">Vérification</span></li><li><span class="en" lang="en">Word filter</span><span class="fr" lang="fr">Filtre de mots</span></li></ul>
-    <h3><span class="en" lang="en">Community</span><span class="fr" lang="fr">Communauté</span></h3><ul class="chips store"><li><span class="en" lang="en">Activity report</span><span class="fr" lang="fr">Rapport d'activité</span></li><li><span class="en" lang="en">Birthdays</span><span class="fr" lang="fr">Anniversaires</span></li><li>Confessions</li><li><span class="en" lang="en">Events</span><span class="fr" lang="fr">Événements</span></li><li><span class="en" lang="en">Giveaways</span><span class="fr" lang="fr">Concours</span></li><li><span class="en" lang="en">Invite tracker</span><span class="fr" lang="fr">Suivi des invitations</span></li><li><span class="en" lang="en">Kick alerts</span><span class="fr" lang="fr">Alertes Kick</span></li><li><span class="en" lang="en">Polls</span><span class="fr" lang="fr">Sondages</span></li><li>Starboard</li><li>Suggestions</li><li><span class="en" lang="en">Temporary voice</span><span class="fr" lang="fr">Vocaux temporaires</span></li><li><span class="en" lang="en">Twitch alerts</span><span class="fr" lang="fr">Alertes Twitch</span></li></ul>
-    <h3><span class="en" lang="en">Support</span><span class="fr" lang="fr">Soutien</span></h3><ul class="chips store"><li><span class="en" lang="en">Forms</span><span class="fr" lang="fr">Formulaires</span></li><li>Tickets</li><li><span class="en" lang="en">Voice support</span><span class="fr" lang="fr">Soutien vocal</span></li></ul>
-    <h3><span class="en" lang="en">Tools</span><span class="fr" lang="fr">Outils</span></h3><ul class="chips store"><li><span class="en" lang="en">Word triggers</span><span class="fr" lang="fr">Mots déclencheurs</span></li><li><span class="en" lang="en">Server builder</span><span class="fr" lang="fr">Constructeur de serveur</span></li><li><span class="en" lang="en">Counter channels</span><span class="fr" lang="fr">Salons compteurs</span></li><li><span class="en" lang="en">Cross-server roles</span><span class="fr" lang="fr">Rôles entre serveurs</span></li><li><span class="en" lang="en">Custom commands</span><span class="fr" lang="fr">Commandes personnalisées</span></li><li><span class="en" lang="en">GitHub feed</span><span class="fr" lang="fr">Fil GitHub</span></li><li><span class="en" lang="en">Reminders</span><span class="fr" lang="fr">Rappels</span></li><li><span class="en" lang="en">Role buttons</span><span class="fr" lang="fr">Boutons de rôles</span></li><li><span class="en" lang="en">Tags (FAQ)</span><span class="fr" lang="fr">Étiquettes (FAQ)</span></li></ul>
-    <h3><span class="en" lang="en">Games</span><span class="fr" lang="fr">Jeux</span></h3><ul class="chips store"><li><span class="en" lang="en">AMP servers</span><span class="fr" lang="fr">Serveurs AMP</span></li><li>Bastion</li><li><span class="en" lang="en">Esport teams</span><span class="fr" lang="fr">Équipes esport</span></li><li><span class="en" lang="en">Farm</span><span class="fr" lang="fr">Ferme</span></li><li><span class="en" lang="en">FiveM server</span><span class="fr" lang="fr">Serveur FiveM</span></li><li><span class="en" lang="en">Free games</span><span class="fr" lang="fr">Jeux gratuits</span></li><li><span class="en" lang="en">Mini-games</span><span class="fr" lang="fr">Mini-jeux</span></li><li><span class="en" lang="en">Mechanic</span><span class="fr" lang="fr">Mécano</span></li><li><span class="en" lang="en">Patch notes</span><span class="fr" lang="fr">Notes de mise à jour</span></li><li><span class="en" lang="en">RedM server</span><span class="fr" lang="fr">Serveur RedM</span></li></ul>
-    <p class="small"><span class="en" lang="en">Your own module is a single JavaScript file. <a href="https://github.com/GuildOP/guildop/blob/main/docs/modules.md">See how</a>.</span><span class="fr" lang="fr">Ton propre module tient dans un seul fichier JavaScript. <a href="https://github.com/GuildOP/guildop/blob/main/docs/modules.md">Voir comment</a>.</span></p>
+    <p class="sub">Eight are built in. 45 more install from the <a href="https://github.com/GuildOP/guildop-modules">module store</a> with one click, and leave as easily.</p>
+    <h3>Built in</h3><ul class="chips"><li>Logging</li><li>Moderation</li><li>Everyday commands</li><li>Welcome and goodbye</li><li>Auto roles</li><li>Levels</li><li>Embeds</li><li>Privacy</li></ul>
+    <h3>Safety</h3><ul class="chips store"><li>Anti-nuke</li><li>Anti-raid</li><li>Ban appeals</li><li>AutoMod</li><li>Discord AutoMod</li><li>Honeypot</li><li>Logs</li><li>Role backup</li><li>Role actions</li><li>Verification</li><li>Word filter</li></ul>
+    <h3>Community</h3><ul class="chips store"><li>Activity report</li><li>Birthdays</li><li>Confessions</li><li>Events</li><li>Giveaways</li><li>Invite tracker</li><li>Kick alerts</li><li>Polls</li><li>Starboard</li><li>Suggestions</li><li>Temporary voice</li><li>Twitch alerts</li></ul>
+    <h3>Support</h3><ul class="chips store"><li>Forms</li><li>Tickets</li><li>Voice support</li></ul>
+    <h3>Tools</h3><ul class="chips store"><li>Word triggers</li><li>Server builder</li><li>Counter channels</li><li>Cross-server roles</li><li>Custom commands</li><li>GitHub feed</li><li>Reminders</li><li>Role buttons</li><li>Tags (FAQ)</li></ul>
+    <h3>Games</h3><ul class="chips store"><li>AMP servers</li><li>Bastion</li><li>Esport teams</li><li>Farm</li><li>FiveM server</li><li>Free games</li><li>Mini-games</li><li>Mechanic</li><li>Patch notes</li><li>RedM server</li></ul>
+    <p class="small">Your own module is a single JavaScript file. <a href="https://github.com/GuildOP/guildop/blob/main/docs/modules.md">See how</a>.</p>
   </section>
 
   <section class="wrap" id="install">
-    <h2><span class="en" lang="en">Install it</span><span class="fr" lang="fr">L’installer</span></h2>
-    <p class="sub"><span class="en" lang="en">You need a small Linux server (Ubuntu is tested), a domain name and about ten minutes.</span><span class="fr" lang="fr">Il te faut un petit serveur Linux (testé sur Ubuntu), un nom de domaine et environ dix minutes.</span></p>
+    <h2>Install it</h2>
+    <p class="sub">You need a small Linux server (Ubuntu is tested), a domain name and about ten minutes.</p>
     <div class="steps">
-      <div class="panel"><b>1</b><p><span class="en" lang="en">Create a Discord application, turn on the Server Members intent, and invite the bot.</span><span class="fr" lang="fr">Crée une application Discord, active l’intent Server Members et invite le bot.</span></p></div>
-      <div class="panel"><b>2</b><p><span class="en" lang="en">Run the installer. It asks for your domain and Discord values, then builds and starts everything.</span><span class="fr" lang="fr">Lance l’installateur. Il demande ton domaine et tes valeurs Discord, puis construit et démarre tout.</span></p><pre><code>git clone https://github.com/GuildOP/guildop.git ~/guildop
+      <div class="panel"><b>1</b><p>Create a Discord application, turn on the Server Members intent, and invite the bot.</p></div>
+      <div class="panel"><b>2</b><p>Run the installer. It asks for your domain and Discord values, then builds and starts everything.</p><pre><code>git clone https://github.com/GuildOP/guildop.git ~/guildop
 cd ~/guildop
 sudo bash scripts/install.sh
 bash scripts/setup.sh</code></pre></div>
-      <div class="panel"><b>3</b><p><span class="en" lang="en">Open your domain, sign in with Discord, and go to Dashboard.</span><span class="fr" lang="fr">Ouvre ton domaine, connecte-toi avec Discord et va dans Tableau de bord.</span></p></div>
+      <div class="panel"><b>3</b><p>Open your domain, sign in with Discord, and go to Dashboard.</p></div>
     </div>
-    <div class="cta"><a class="btn ghost" href="https://github.com/GuildOP/guildop/tree/main/docs/site"><span class="en" lang="en">Read the docs</span><span class="fr" lang="fr">Lire la documentation</span></a><a class="btn ghost" href="https://guildop.xyz/host"><span class="en" lang="en">Or let us host it, 5 $ a month</span><span class="fr" lang="fr">Ou on l’héberge, 5 $ par mois</span></a></div>
+    <div class="cta"><a class="btn ghost" href="https://github.com/GuildOP/guildop/tree/main/docs/site">Read the docs</a><a class="btn ghost" href="https://guildop.xyz/host">Or let us host it, 5 $ a month</a></div>
   </section>
 
   <section class="wrap" id="story">
-    <h2><span class="en" lang="en">Who makes this</span><span class="fr" lang="fr">Qui fait ça</span></h2>
+    <h2>Who makes this</h2>
     <div class="panel wide">
-      <p><span class="en" lang="en">I have been scripting bots since 1995, in the IRC era. GuildOP is what I would want to hand to anyone running a Discord community: simple to own, easy to read, nothing locked away.</span><span class="fr" lang="fr">Je programme des bots depuis 1995, à l’époque d’IRC. GuildOP est ce que je voudrais remettre à toute personne qui gère une communauté Discord : simple à posséder, facile à lire, rien de verrouillé.</span></p>
-      <p><span class="en" lang="en">It started as a private bot for my own servers. Making it open source means you can read every line, change it, and keep it running after I stop.</span><span class="fr" lang="fr">C’était d’abord un bot privé pour mes propres serveurs. En open source, tu peux lire chaque ligne, la changer, et le garder en marche après moi.</span></p>
-      <p><b><span class="en" lang="en">Where money goes.</span><span class="fr" lang="fr">Où va l’argent.</span></b> <span class="en" lang="en">I host other projects, bots and game servers for free and pay a little to cover the costs. There has never been a profit and it is mostly for fun.</span><span class="fr" lang="fr">J’héberge gratuitement d’autres projets, bots et serveurs de jeu, et je paie un peu pour couvrir les coûts. Il n’y a jamais eu de profit : c’est surtout pour le plaisir.</span></p>
-      <p><b><span class="en" lang="en">About the install ping.</span><span class="fr" lang="fr">Le message d’installation.</span></b> <span class="en" lang="en">A fresh install can send one message saying it is online, with a random id, the version, your server name and member count. Turn it off with</span><span class="fr" lang="fr">Une nouvelle installation peut envoyer un seul message disant qu’elle est en ligne, avec un identifiant aléatoire, la version, le nom du serveur et son nombre de membres. Désactive-le avec</span> <code>ANNOUNCE_INSTANCE=0</code>.</p>
+      <p>I have been scripting bots since 1995, in the IRC era. GuildOP is what I would want to hand to anyone running a Discord community: simple to own, easy to read, nothing locked away.</p>
+      <p>It started as a private bot for my own servers. Making it open source means you can read every line, change it, and keep it running after I stop.</p>
+      <p><b>Where money goes.</b> I host other projects, bots and game servers for free and pay a little to cover the costs. There has never been a profit and it is mostly for fun.</p>
+      <p><b>About the install ping.</b> A fresh install can send one message saying it is online, with a random id, the version, your server name and member count. Turn it off with <code>ANNOUNCE_INSTANCE=0</code>.</p>
     </div>
   </section>
 
   <section class="wrap" id="join">
     <div class="panel wide join">
-      <div><h2><span class="en" lang="en">Come say hi</span><span class="fr" lang="fr">Viens dire bonjour</span></h2><p><span class="en" lang="en">Questions, bugs or a module idea? The Discord is the fastest way. Pull requests are welcome.</span><span class="fr" lang="fr">Une question, un bogue ou une idée de module ? Le Discord est le plus rapide. Les contributions sont bienvenues.</span></p></div>
-      <div class="cta"><a class="btn" href="https://discord.gg/9FhuaVJbGb"><span class="en" lang="en">Join the Discord</span><span class="fr" lang="fr">Rejoindre le Discord</span></a><a class="btn ghost" href="https://github.com/GuildOP/guildop/blob/main/CONTRIBUTING.md"><span class="en" lang="en">Contribute</span><span class="fr" lang="fr">Contribuer</span></a></div>
+      <div><h2>Come say hi</h2><p>Questions, bugs or a module idea? The Discord is the fastest way. Pull requests are welcome.</p></div>
+      <div class="cta"><a class="btn" href="https://discord.gg/9FhuaVJbGb">Join the Discord</a><a class="btn ghost" href="https://github.com/GuildOP/guildop/blob/main/CONTRIBUTING.md">Contribute</a></div>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap foot">
-    <span><span class="en" lang="en">MIT licensed. Made by the GuildOP contributors. No cookies and no trackers on this page. It is served by GitHub, which sees your IP address.</span><span class="fr" lang="fr">Licence MIT. Fait par les contributeurs de GuildOP. Aucun témoin (cookie) ni traqueur sur cette page. Elle est servie par GitHub, qui voit ton adresse IP.</span></span>
-    <span><a href="https://github.com/GuildOP">GitHub</a> · <a href="https://guildop.xyz">guildop.xyz</a> · <a href="https://guildop.xyz/host/legal/privacy"><span class="en" lang="en">Privacy</span><span class="fr" lang="fr">Confidentialité</span></a></span>
+    <span>MIT licensed. Made by the GuildOP contributors. No cookies and no trackers on this page. It is served by GitHub, which sees your IP address.</span>
+    <span><a href="https://github.com/GuildOP">GitHub</a> · <a href="https://guildop.xyz">guildop.xyz</a> · <a href="https://guildop.xyz/host/legal/privacy">Privacy</a></span>
   </div>
 </footer>
 </body>
